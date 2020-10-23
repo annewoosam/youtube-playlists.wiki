@@ -62,8 +62,16 @@ I need:
 
 Here's how this plays out:
 
-crud.py, model.py, seed_database.py, server.py, template.json, template.html
+```sh
+Info Needed	model.py	crud.py	seed_database.py	server.py	template.json	template.html
+Folder name	N/A	N/A	N/A	N/A	Folder Name to replace template	Folder Name to replace template
+Model name	Model name using folder name	Model name lowercased	Model name	Model name both singular and plural lowercased	Model name singular lower case	Model name plural lower cased
+Table name	Table name based on pluralizing (adding s to end) the Model name and lowercasing it	N/A	N/A	N/A	N/A	N/A
+Column Names	All column names	All column names excepting primary ID	All column names excepting primary ID	All column names excepting primary ID	All column names excepting primary ID	All column names excepting primary ID
+Database Name	The database name	N/A	N/A	N/A	N/A	N/A
+Chart Names	N/A	N/A	N/A	N/A	N/A	Your Chart name without spaces
 
+```
 Once I have a template I can open any file and edit it from the terminal using nano filename and ctrl-X to exit and get the save changes prompt.
 
 In the next iteration, played out on another small database, hours, I will show the refinement for copying the templates rather than creating them.
