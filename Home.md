@@ -2,7 +2,7 @@ Welcome to the youtube-playlists wiki!
 
 A repository for a youtube web-app table for playlists.
 
-playlist_id, channel_name, playlistname, number_of_videos, date_updated.
+playlist_id, channel_name, playlist_name, number_of_videos, date_updated.
 
 Because this is a small table, I will use it to illustrate how we can use repetition across a process to create a more streamlined process for creating a web-page by surfacing patterns.
 
