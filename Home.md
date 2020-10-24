@@ -4,7 +4,7 @@ A repository for a youtube web-app table for playlists.
 
 playlist_id, channel_name, playlist_name, number_of_videos, last_updated.
 
-Because this is a small table, I will use it to illustrate how we can use repetition across a process to create a more streamlined process for creating a web-page by surfacing patterns.The first pass through was documented in the youtube-creator-monthly wiki.
+Because this is a small table, I will use it to illustrate how we can use repetition across a process to create a more streamlined process for creating a web-page by surfacing patterns. The first pass through was documented in the youtube-creator-monthly wiki.
 
 This time I will cut out the process of creating the table in psql, inserting data into it and querying it because we determined in the first round that creating the model and interactively querying it after the database was seeded in our initial project youtube_monthly_creator would produce the same results.
 
