@@ -74,7 +74,7 @@ Chart Names	N/A	N/A	N/A	N/A	N/A	Your Chart name without spaces
 ```
 Once I have a template I can open any file and edit it from the terminal using nano filename and ctrl-X to exit and get the save changes prompt. 
 
-Or, I can drag my folder onto aVisual Studio Code shortcut and use it to do split screen editing of the files side by side, copying the templates. I can even use a linter extension to catch errors and shortcuts to replace all occurrences of an item in the file, but must be careful to start with the longest item name to avoid making mistakes.
+Or, I can drag my folder onto a Visual Studio Code shortcut and use it to do split screen editing of the files side by side, copying the templates. I can even use a linter extension to catch errors and shortcuts to replace all occurrences of an item in the file, but must be careful to start with the longest item name to avoid making mistakes.
 
 When done I'll rename the json and html files to the model name in singular and plural lower-cased, respectively then cd into the folder, commit my changes as "first cycle through" (git commit -a -m "first cycle through") and push the changes out to GitHub (git push origin master).
 
