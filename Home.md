@@ -10,7 +10,7 @@ This time I will cut out the process of creating the table in psql, inserting da
 
 Once this GitHub repository is created I can start by making my project folder, virtual environment, installing and exporting requirements, creating sub-directories and shell python, html and json files, then connecting the project folder to the GitHub repo then follow this process for all the relate sub-projects.
 
-Then when I turn to creating the actual code for the files, more patterns appear, allowing me to create template files that can, in a third iteration, be used to further streamline the process by copying and editing templates (using the cp command) rather than create the files and edit them. I can even create a quick table for the 6 files needed to remind me what variables to use each time I need to name a file or create a name for a route, function or variable.
+Then, when I turn to creating the actual code for the files, more patterns appear, allowing me to create template files that can, in a third iteration, be used to further streamline the process by copying and editing templates (using the cp command) rather than create the files and edit them. I can even create a quick table for the 6 files needed to remind me what variables to use each time I need to name a file or create a name for a route, function or variable.
 
 From the Terminal 
 
